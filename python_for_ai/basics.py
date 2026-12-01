@@ -101,3 +101,78 @@ for i in range(1,11):
 
 # range(start, stop, step)
 
+#  print table 
+
+num = int(input("Enter the number: "))
+for i in range(1,11):
+    print(f"{num}X{i}={num*i}")
+
+
+
+# iterating though strings 
+
+name = "Dipesh"
+for i in name:
+    print(i)
+
+# Count vowels in your name
+
+vowels = ["a","e","i","o","u"]
+count = 0
+name = input("Enter your name: ")
+for character in name.lower():
+    if character in vowels:
+        count = count+1
+
+print(f"{name} has {count} vowels in their name.")
+
+# While loops 
+
+number = 1
+while number <= 5:
+    print(number)
+    number = number + 1
+
+# password sim
+
+correct_password = "Dipesh@23"
+
+password = input("Enter the password: ")
+while password!=correct_password:
+    print("Incorrect password try again!")
+    password = input("Enter the password: ")
+
+print("Correct password! welcome user!")
+
+
+
+# reverse number 
+
+number = int(input("Enter number: "))
+
+reverse = 0
+
+while number > 0:
+    digit = number % 10
+    reverse = reverse*10 + digit
+    number = number // 10
+
+print(f"Reversed number is: {reverse}")
+
+
+# nested loops 
+
+for i in range(4):
+    for j in range(5):
+        print(i,j)
+
+
+# tables using nested loops 
+
+for i in range(1,6):
+    print(f"Table of {i}")
+
+    for j in range(1,11):
+        print(F"{i}X{j}={i*j}")
+
+    print()
