@@ -176,3 +176,72 @@ for i in range(1,6):
         print(F"{i}X{j}={i*j}")
 
     print()
+
+
+# Strings
+
+name = "Dipesh"
+
+print(name[0])
+print(name[1])
+print(name[2])
+print(name[3])
+print(name[4])
+print(name[5])
+
+print("Reverse")
+
+print(name[-1])
+print(name[-2])
+print(name[-3])
+print(name[-4])
+print(name[-5])
+print(name[-6])
+
+# String slicing
+# string[start:stop:step]
+
+print("Now string Slicing")
+
+print(name[0:3])  # only first three 3 will get print 
+print(name[1:]) # from second character till the last 
+print(name[:4]) # from the start till 3rd index
+print(name[:])  # full word will get print 
+
+# reverse a string with string slicing method 
+
+print("reverse a string with string slicing method")
+print(name[::-1])
+
+# String Concatenation
+
+first_name = "Dipesh"
+last_name = "Wadhwani"
+
+full_name = first_name + " " + last_name
+
+print(full_name)
+
+# String repitition
+
+word = "Dips"
+print(word * 3)
+
+
+# length of string 
+
+name = "Dipesh"
+print(len(name))
+
+
+# Palindrome
+
+word = input("Enter the word: ")
+
+reversed_word = word[::-1]
+
+if word.lower() == reversed.lower():
+    print("Palindrome")
+
+else:
+    print("Not Palindrome")
