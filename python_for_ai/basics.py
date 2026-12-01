@@ -302,3 +302,17 @@ text = "Python is very powerful"
 words = text.split()
 
 print(words)
+
+# like there is split , there is join() which converts list of strings in strings
+
+languages = ["Python", "Java", "C++"]
+
+result = ", ".join(languages)
+
+print(result)
+
+# count() -- Counts how many times a substring appears.
+
+text = "python is easy and python is powerful"
+
+print(text.count("python"))
