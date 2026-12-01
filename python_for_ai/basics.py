@@ -47,3 +47,57 @@ c=int(c)
 print(c) #after
 print(type(c))
 
+#taking input 
+
+name = input("What is your name: ")
+print("Hello",name)
+
+# Multiple inputs single line 
+
+name,age = input("Enter your name and age: ").split()
+print(name)
+print(age)
+
+#in multiple inputs if we want both of them as integers 
+
+a,b = map(int,input("Enter 2 numbers for addition: ").split())         # map(int....) converts both of them into int
+sum=a+b
+print(sum)
+
+# f-strings 
+
+name = input("Enter your name: ")
+print(f"Hello {name}")
+
+# conditional statements 
+
+age = 18 
+if age >= 18:
+    print("You can drive")
+
+else:
+    print("You cant drive")
+
+
+# using logical operators and conditional loops 
+
+age = 19
+has_license = True
+
+if age >= 18 and has_license:
+    print("You can drive")
+else:
+    print("You cant drive")
+
+
+# Looooooooooooooooooooopppppppssssss
+
+for i in range(5):
+    print("Hello Dips!")
+
+
+for i in range(1,11):
+    print(i)
+
+# range(start, stop, step)
+
