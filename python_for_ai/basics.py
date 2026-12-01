@@ -245,3 +245,60 @@ if word.lower() == reversed.lower():
 
 else:
     print("Not Palindrome")
+
+# Changing case of strings 
+# upper()
+
+text = "hello everyone"
+print(text.upper())
+
+text = "HELLO EVERYONE"
+print(text.lower())
+
+text = "python programming language"
+print(text.title())
+
+text = "PyThOn"
+print(text.swapcase())
+
+# If there is any spaces or anything so we use strip() to remove blank spaces
+
+email = "           dipeshwadhwani59@gmail.com           "
+print(email.strip())
+
+# there is also "lstrip" and "rstrip"  in lstrip spaces are removed from the left and same for the rstrip
+
+# strip chars 
+text = "www.python.com"
+
+print(text.strip("w.com"))
+#This removes any matching characters from both ends, not the exact substring "w.com".
+
+
+# Replacing texts 
+
+text = "I love mango"
+
+new_text = text.replace("mango","strawberry")
+
+print(new_text)
+
+
+
+# Split 
+# This is one of the most important methods for backend development and data processing.
+
+data = "Dipesh,20,Pune,Python"
+
+result = data.split(",")
+
+print(result)
+
+
+# second example with white spaces 
+
+text = "Python is very powerful"
+
+words = text.split()
+
+print(words)
