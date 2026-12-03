@@ -316,3 +316,67 @@ print(result)
 text = "python is easy and python is powerful"
 
 print(text.count("python"))
+
+# Lists - Lists are ordered and they are mutable
+
+marks = [95,98,59,85,65]
+print(marks)
+
+#mutable 
+fruits = ["Apple","Banana","Mango"]
+fruits[1] = "Orange"
+print(fruits)
+
+#It allows different data 
+student = ["Dipesh",19,85.5,True]
+print(student)
+
+#nested data
+
+students = [
+    ["rahul",85],
+    ["Amit",98],
+    ["Rohan",90]    
+]
+print(students)
+
+
+# Using list constructor 
+
+numbers = list((10,20,30))
+print(numbers)
+
+# Converting string into list 
+
+name = "Python"
+letters = list(name)
+print(letters)     # output will be ['P', 'y', 't', 'h', 'o', 'n']
+
+fruits = ["Apple","Banana","Mango","Strawberry"]
+print(fruits[0])
+print(fruits[2])
+print(fruits[3])
+print(fruits[-1])
+
+# finding the length of list 
+fruits = ["Apple","Banana","Mango","Strawberry"]
+print(len(fruits))
+
+# if you want to add an element in the list so use append
+
+fruits = ["Apple","Banana","Mango","Strawberry"]
+fruits.append("orange")
+print(fruits)
+
+# if you want to add at specefic index then use insert()
+
+fruits = ["Apple","Banana"]
+fruits.insert(1,"Orange")
+print(fruits)
+
+# extend() - Adds multiple elements from another iterable to the end of the list.
+
+numbers = [10,20,30]
+numbers.extend([40,50,60])
+print(numbers)
+
