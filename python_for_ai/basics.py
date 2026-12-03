@@ -401,3 +401,9 @@ numbers.remove(20)
 
 print(numbers)
 
+# remove(value)        	Removes a matching value
+#pop(index)          	Removes and returns an element
+#del	                    Deletes using index or slice
+#clear()	                Removes everything
+
+
