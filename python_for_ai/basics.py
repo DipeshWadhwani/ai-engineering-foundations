@@ -380,3 +380,24 @@ numbers = [10,20,30]
 numbers.extend([40,50,60])
 print(numbers)
 
+# difference between append and extend 
+
+a = [10, 20]
+a.append([30, 40])
+
+print(a)   # output -> [10, 20, [30, 40]]
+
+# now the extend one 
+b = [10, 20]
+b.extend([30, 40])
+
+print(b)    # output -> [10, 20, 30, 40]
+
+# remove element 
+
+numbers = [10, 20, 30, 40]
+
+numbers.remove(20)
+
+print(numbers)
+
