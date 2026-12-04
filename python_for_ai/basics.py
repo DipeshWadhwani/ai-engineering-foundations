@@ -407,3 +407,55 @@ print(numbers)
 #clear()	                Removes everything
 
 
+# Searching in the list
+
+students = ["a","b","c","d"]
+
+if "a" in students:
+    print("Student found!")
+else:
+    print("Student not found!")
+
+# index() – Returns the index of the first occurrence.
+
+numbers = [10, 20, 30, 20]
+
+print(numbers.index(20))
+
+# count() – Counts how many times a value appears.
+
+numbers = [10, 20, 30, 20, 20]
+
+print(numbers.count(20))
+
+# sort() Sorts the original list.
+
+numbers = [50, 10, 40, 20, 30]
+
+numbers.sort()
+
+print(numbers)
+
+# sorted() - Returns a new sorted list without modifying the original.
+
+numbers = [50, 10, 40, 20, 30]
+
+new_numbers = sorted(numbers)
+
+print("Original:", numbers)
+print("Sorted:", new_numbers)
+
+# reverse - 
+
+numbers = [10, 20, 30, 40]
+
+numbers.reverse()
+
+print(numbers)
+
+# Tuples - Tuples is immutable  (Everything same as lists just tuple is immutable)
+
+student = ("Rahul", 19, 85.5, "Computer Science")
+
+print(student)
+
