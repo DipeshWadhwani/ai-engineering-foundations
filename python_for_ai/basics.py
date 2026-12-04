@@ -459,3 +459,74 @@ student = ("Rahul", 19, 85.5, "Computer Science")
 
 print(student)
 
+# Set - unordered collection , does not allow duplicate elements , it is mutable 
+
+numbers = {10, 20, 30, 20, 10}
+
+print(numbers)  # result - {10, 20, 30}
+
+# Normal set
+numbers = {10, 20, 30}
+
+# Empty set
+empty = set()
+
+# Converting a list into a set
+values = set([10, 20, 20, 30])
+
+print(numbers)
+print(empty)
+print(values)
+
+# next example
+
+name = {"dips","kush","mona"}
+# add element
+name.add("harsha")
+
+
+#add() adds one element.
+#update() adds multiple elements.
+#remove() raises an error if the element doesn't exist.
+#discard() doesn't raise an error if it doesn't exist.
+#clear() empties the set.
+
+# Union A|B - All unique elements from both of the sets 
+# Intersection A&B - Common elements 
+# Difference A-B -> Elements in A but not in B
+# Symmetric difference A^B -> Elements that are not common on both of the sets
+
+A = {10,20,30,40}
+B = {30,40,50,60}
+
+print("Union:- ",A.union(B))
+print("Intersection:- ",A.intersection(B))
+print("Difference:- ",A.difference(B))
+print("Symmetric Difference:- ",A.symmetric_difference(B))
+
+# Dictionary holds data in key - value pairs.
+
+students = {
+    "name" : "Dipesh",
+    "Age" : 19,
+    "City" : "Pune"
+}
+
+print(students["name"])
+print(students.get("name"))
+# Difference between get and normal is that if the value is not present in the dictionary then "None" will be shown and normal one will show "key error"
+
+students["gf"] = "Mona" # adding new key
+
+print(students)
+
+# add multiple vsalues - >  
+students.update({"age": 22, "course": "BSc"})
+
+# Removing data
+
+student.pop("age")  # Removes age
+del student["city"]  # Deletes city
+student.clear()  # Removes everything
+
+
