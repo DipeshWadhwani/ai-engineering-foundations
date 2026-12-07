@@ -556,3 +556,25 @@ def prod(a=0,b=0):     # 0 and 0 is default value
     print(f"The product of {a}, and {b} is {product}")
 
 prod(2,3)
+
+#Recursion - When function calls itself repeatedly
+
+# print backwards
+def show(n):
+    if(n==0):      # This is the base case 
+        return 
+    print(n)
+    show(n-1)   # here function show() is calling itself
+
+show(10)
+
+# Factorial 
+
+def fact(n):
+    if(n==0 or n==1):
+        return 1
+    else:
+        return n * fact(n-1)
+    
+
+print(fact(4))
