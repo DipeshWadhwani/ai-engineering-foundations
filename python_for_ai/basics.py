@@ -530,3 +530,10 @@ del student["city"]  # Deletes city
 student.clear()  # Removes everything
 
 
+# Functions :- Block of statements that perform specefic task.
+
+def sum(a,b):
+    return a+b
+
+q1 = sum(6,5)
+print(q1)
