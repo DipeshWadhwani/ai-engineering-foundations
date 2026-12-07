@@ -532,8 +532,27 @@ student.clear()  # Removes everything
 
 # Functions :- Block of statements that perform specefic task.
 
+# 1st method
 def sum(a,b):
     return a+b
 
 q1 = sum(6,5)
 print(q1)
+
+# 2nd method 
+def cal_sum(a,b):
+    sum=a+b
+    print(sum)
+
+sum(2,3)
+
+# built in functions -- already written in python - eg. print(),if else etc
+# user defined functions -- user defines the meaning -- eg cal_sum, sum, avg etc
+
+# default parameters - if no value is passed then it will default take the value which we programmers has set so that no error should comw 
+
+def prod(a=0,b=0):     # 0 and 0 is default value
+    product=a*b
+    print(f"The product of {a}, and {b} is {product}")
+
+prod(2,3)
