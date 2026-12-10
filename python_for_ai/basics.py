@@ -578,3 +578,36 @@ def fact(n):
     
 
 print(fact(4))
+
+
+# use recursion and calculate sum of first n natural numbers 
+
+def cal_sum(n):
+    if (n==0):
+        return 
+    return cal_sum(n-1)+n
+
+sum = cal_sum(5)
+print(sum)
+
+# use recursion to print all elements in the list 
+
+def print_list(list,idx=0):
+    if(idx==len(list)):
+        return
+    print(list[idx])
+    print_list(list,idx+1)
+
+cars = ["Rolls-Royce","Bentley","Mercedes","Ferrari","Lamborghini","BMW"]
+print_list(cars)
+
+
+# File input output 
+# Python can be used to perform operations on a file. (REad,Write data)
+
+# Open and Close file 
+
+# f = open("file_name","mode")
+# data = f.read()
+# f.close()
+# mode ---> r: read mode , w: write mode
