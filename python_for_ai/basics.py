@@ -240,7 +240,7 @@ word = input("Enter the word: ")
 
 reversed_word = word[::-1]
 
-if word.lower() == reversed.lower():
+if word.lower() == reversed_word.lower():
     print("Palindrome")
 
 else:
@@ -523,13 +523,6 @@ print(students)
 # add multiple vsalues - >  
 students.update({"age": 22, "course": "BSc"})
 
-# Removing data
-
-student.pop("age")  # Removes age
-del student["city"]  # Deletes city
-student.clear()  # Removes everything
-
-
 # Functions :- Block of statements that perform specefic task.
 
 # 1st method
@@ -584,7 +577,7 @@ print(fact(4))
 
 def cal_sum(n):
     if (n==0):
-        return 
+        return 0
     return cal_sum(n-1)+n
 
 sum = cal_sum(5)
@@ -611,3 +604,17 @@ print_list(cars)
 # data = f.read()
 # f.close()
 # mode ---> r: read mode , w: write mode
+# modes :-  'r': read, 'w': write, 'x':create a new file and open it for writing, 'a': open for writing appending to the end of the file if it exists, 'b': binary mode, 't': text mode 
+
+# methods :- 1. read(): reads the eentire file, 2. readline(): read one line, 3. readlines(): returns lines as list, 4. write(): writes content, 5. close(): closes the file 
+
+# Writing into a file.
+with open("practice_file.txt","w") as file:
+    file.write("Hello Dipesh!\n")
+    file.write("You are the greatest!")
+
+# reading the file
+
+with open("practice_file.txt","r") as file:
+    content = file.read()
+    print(content)
