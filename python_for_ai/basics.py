@@ -777,3 +777,95 @@ class developer(Employee):
 
 dev = Developer("Dipesh",10000000,"Python")
 dev.show_details()
+
+
+# Polymorphism - Same method , different behaviour 
+# Polymorphism means the same method or interface can behave differently depending on the object using it.
+
+
+class Dog:
+
+    def sound(self):
+        print("Dog barks")
+
+
+class Cat:
+
+    def sound(self):
+        print("Cat meows")
+
+
+class Cow:
+
+    def sound(self):
+        print("Cow moos")
+
+
+dog = Dog()
+cat = Cat()
+cow = Cow()
+
+dog.sound()
+cat.sound()
+cow.sound()
+
+
+# method overriding 
+
+
+class Employee:
+
+    def work(self):
+        print("Employee is working")
+
+
+class Developer(Employee):
+
+    def work(self):
+        print("Developer is writing code")
+
+
+class Manager(Employee):
+
+    def work(self):
+        print("Manager is managing the team")
+
+
+dev = Developer()
+manager = Manager()
+
+dev.work()
+manager.work()
+
+
+
+# Abstraction - Hiding complexity
+# Abstraction means showing only the necessary functionality and hiding the complicated implementation.
+
+
+from abc import ABC, abstractmethod
+
+class Animal(ABC):
+
+    @abstractmethod
+    def sound(self):
+        pass
+
+
+class Dog(Animal):
+
+    def sound(self):
+        print("Dog barks")
+
+
+class Cat(Animal):
+
+    def sound(self):
+        print("Cat meows")
+
+
+dog = Dog()
+cat = Cat()
+
+dog.sound()
+cat.sound()
