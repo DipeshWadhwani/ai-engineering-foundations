@@ -869,3 +869,51 @@ cat = Cat()
 
 dog.sound()
 cat.sound()
+
+# static method - A static method is a function inside a class that doesn't need self or cls.
+
+class ClassName:
+
+    @staticmethod
+    def method_name():
+        # code
+        pass
+
+
+
+class Calculator:
+
+    @staticmethod
+    def add(a, b):
+        print("Addition:", a + b)
+
+    @staticmethod
+    def multiply(a, b):
+        print("Multiplication:", a * b)
+
+
+Calculator.add(10, 20)
+Calculator.multiply(5, 4)
+
+
+# class method - works with the class 
+
+
+class Student:
+
+    total_students = 0
+
+    def __init__(self, name):
+        self.name = name
+        Student.total_students += 1
+
+    @classmethod
+    def show_total(cls):
+        print("Total students:", cls.total_students)
+
+
+s1 = Student("Dipesh")
+s2 = Student("Mona")
+s3 = Student("Rahul")
+
+Student.show_total()
