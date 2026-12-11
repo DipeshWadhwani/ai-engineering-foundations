@@ -683,3 +683,97 @@ account = BankAccount("Mona",50000)
 
 account.withdraw(50000)
 account.show_balance()
+
+# There are 4 pillars of OOPs 
+# 1. Encapsulation - Protecting data 
+# 2. Inheritance - Reusing code 
+# 3. Polymorphism - Same method, different behaviour
+# 4. Abstraction - Hiding complicated details 
+
+# 1. Encapsulation : Encapsulation means keeping data and the functions that work with that data inside one class, and controlling how that data is changed.
+
+
+class BankAccount:
+
+    def __init__(self, balance):
+        self.__balance = balance
+
+    def deposit(self, amount):
+        if amount > 0:
+            self.__balance += amount
+            print("Money deposited!")
+        else:
+            print("Invalid amount!")
+
+    def withdraw(self, amount):
+        if amount > self.__balance:
+            print("Insufficient balance!")
+
+        elif amount <= 0:
+            print("Invalid amount!")
+
+        else:
+            self.__balance -= amount
+            print("Money withdrawn!")
+
+    def show_balance(self):
+        print("Balance:", self.__balance)
+
+
+account = BankAccount(50000)
+
+account.deposit(10000)
+account.withdraw(5000)
+account.show_balance()
+
+
+# 2. Inheritance - Reusing code 
+# Inheritance means one class can use the variables and methods of another class.
+
+# Parent class: The class whose functionality is inherited.
+# Child class: The class that inherits that functionality.
+
+
+class Employee:
+
+    def show_details(self):
+        print("I am an employee")
+
+    def work(self):
+        print("I am working")
+
+
+class Developer(Employee):
+
+    def write_code(self):
+        print("I write Python code")
+
+
+dev = Developer()
+
+
+dev.show_details()
+dev.work()
+dev.write_code()
+
+# super()
+# The child class needs its own additional information, but it also needs the parent's information.
+# Instead of repeating the parent's initialization code, use super().
+
+class Employee:
+    def __init__(self,name,salary):
+        self.name = name
+        self.salary = salary
+
+class developer(Employee):
+    def __init__(self,name,salary,language):
+        super().__init__(name,salary)
+        self.language=language
+
+    def show_details(self):
+        print("Name: ",self.name)
+        print("Salary",self.salary)
+        print("Language",self.language)
+
+dev = Developer("Dipesh",10000000,"Python")
+dev.show_details()
