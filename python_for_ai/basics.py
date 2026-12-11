@@ -618,3 +618,68 @@ with open("practice_file.txt","w") as file:
 with open("practice_file.txt","r") as file:
     content = file.read()
     print(content)
+
+
+
+# OOPs -> Object Oriented Programming
+
+# class - blueprint 
+# object - instance of class
+# attribute - variable inside class and object
+# method - function inside a class
+# constructor - initializes an object
+# self - refers to the current object
+
+# creating class and objects 
+
+class Employee:
+    def __init__(self,name,age,salary):
+        self.name = name
+        self.age = age
+        self.salary = salary
+
+    def disp(self):
+        print("Name: ",self.name)
+        print("Age: ",self.age)
+        print("Salary: ",self.salary)
+
+#objects 
+emp1 = Employee("Dipesh",19,1000000)
+emp2 = Employee("Mona",18,1000000)
+
+emp1.disp()
+emp2.disp()
+
+# Bank system with oop
+
+class BankAccount:
+    def __init__(self,owner,balance):
+        self.owner = owner
+        self.balance = balance
+
+    def deposit(self,amount):
+        self.balance = self.balance + amount
+        print("Anmount deposited: ", amount)
+
+    def withdraw(self,amount):
+        if amount <= self.balance:
+            self.balance = self.balance - amount
+            print("Amount withdrawn: ",amount)
+        else:
+            print("Insufficient balance!")
+
+    def show_balance(self):
+        print("Current balance: ",self.balance)
+
+
+account = BankAccount("Dipesh",50000)
+
+account.deposit(50000)
+account.show_balance()
+
+print("-----------------------------")
+
+account = BankAccount("Mona",50000)
+
+account.withdraw(50000)
+account.show_balance()
